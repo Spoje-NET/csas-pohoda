@@ -5,10 +5,10 @@
 String[] distributions = [
 			'debian:bookworm',
 			'debian:trixie',
-			'debian:forky',
+			// 'debian:forky',    // multiflexi-csas, php-spojenet-abo-parser, pohoda-abo-importer not installable, vitex#433
 			// 'ubuntu:jammy', // multiflexi-csas (dependency of multiflexi-csas-pohoda) is not built for jammy
 			'ubuntu:noble',
-			'ubuntu:resolute',
+			// 'ubuntu:resolute',    // multiflexi-csas, php-spojenet-abo-parser, pohoda-abo-importer not installable, vitex#433
 ]
 
 String vendor = 'vitexsoftware'
